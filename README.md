@@ -7,11 +7,7 @@
 
 ---
 
-### Мои проекты
 
-| Проект | Стек и инструменты | Что реализовано |
-| :--- | :--- | :--- |
-| **[ShawarmaShop API Tests](https://github.com/IamTomatik/shawarma-shop-api-tests)** | `Postman` `JavaScript` `REST API` | Автоматизированный E2E-сценарий заказа и оплаты (наследование Bearer-токена, генерация `Idempotency-Key`, проверка асинхронных статусов) + тест-кейс |
 
 ---
 
